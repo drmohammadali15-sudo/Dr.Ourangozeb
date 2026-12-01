@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Ourangozeb — MBBS, MD Medicine Specialist | Berhampore",
+  "description": "Official medical practice website of Dr. Ourangozeb (MBBS, MD Medicine Specialist & Physician, 13 years experience) at SS Medicate, Pikhana Road, Ranibagan, Berhampore, Murshidabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
